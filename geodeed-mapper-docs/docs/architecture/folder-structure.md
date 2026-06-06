@@ -1,0 +1,74 @@
+# Folder Structure
+
+```text
+geodeed-mapper/
+  README.md
+  docker-compose.yml
+  .env.example
+  Makefile
+
+  docs/
+    product/
+    architecture/
+    geodesy/
+    data/
+    testing/
+    risk/
+    ux/
+    ai/
+    codex/
+
+  backend/
+    app/
+      main.py
+      api/
+        parcels.py
+      models/
+        schemas.py
+      services/
+        parcel_service.py
+      geodesy/
+        bearing.py
+        traverse.py
+        closure.py
+        area.py
+      exports/
+        geojson_export.py
+        kml_export.py
+        csv_export.py
+        pdf_export.py
+    tests/
+      test_bearing.py
+      test_traverse.py
+      test_closure.py
+      test_area.py
+      test_exports.py
+      fixtures/
+
+  frontend/
+    src/
+      app/
+        page.tsx
+        projects/
+          new/
+            page.tsx
+      components/
+        BearingDistanceTable.tsx
+        StartingPointForm.tsx
+        MapViewer.tsx
+        ParcelLayer.tsx
+        ClosureReportCard.tsx
+        AreaReportCard.tsx
+        ConfidenceBadge.tsx
+        ExportButtons.tsx
+        WarningPanel.tsx
+      lib/
+        api.ts
+        geodesy/
+          bearing.ts
+          bearing.test.ts
+        map/
+          geojson.ts
+      types/
+        geodetic.ts
+```
